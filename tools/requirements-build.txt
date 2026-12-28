@@ -1,0 +1,6 @@
+# Authoring-only dependencies for build_maps.py.  They are not required to
+# run the already-built offline demo.
+pyrosm==0.29.1
+networkx>=3.3
+numpy>=2.0
+pyproj>=3.7

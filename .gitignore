@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.log
+
+# Authoring downloads and temporary files
+work/
+*.osm.pbf
+*.raw

@@ -1,0 +1,8 @@
+osmnx==2.2.0
+networkx>=3.3
+pandas>=2.1
+geopandas>=1.0
+matplotlib>=3.8
+scikit-learn>=1.5
+scipy>=1.13
+shapely>=2.0
