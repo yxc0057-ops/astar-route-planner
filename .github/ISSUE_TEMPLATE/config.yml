@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题与项目讨论
+    url: https://github.com/yxc0057-ops/astar-route-planner/discussions
+    about: 安装、使用、演示结果或设计想法可先发起讨论。

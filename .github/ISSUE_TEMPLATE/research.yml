@@ -1,0 +1,37 @@
+name: 设计或调研
+description: 在实现前评估模型、算法、数据源或技术取舍
+title: "[Research] "
+labels:
+  - type/research
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 需要回答的问题
+      description: 写清楚要做出什么决定或消除什么不确定性。
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: 备选方案
+      description: 列出已知方案、约束、代价或风险。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 需要的证据
+      description: 例如最小实验、数据比较、正确性论证或使用条款。
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望产出
+      description: 结论、设计文档、原型或其他可审阅结果。
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: 依赖
+      placeholder: 无

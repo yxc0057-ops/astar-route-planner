@@ -1,0 +1,49 @@
+name: 缺陷报告
+description: 报告可复现的错误或回归
+title: "[Bug] "
+labels:
+  - type/bug
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 实际发生了什么，期望发生什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开...
+        2. 选择...
+        3. 点击...
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: 地图与起点终点
+      placeholder: 例如：上海，示例路线，中点道路设为封闭
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      placeholder: Windows 版本、Python 版本、提交号
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图或日志
+      description: 请删除个人信息、密钥和无关的本机路径。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我搜索了现有 issue，没有重复报告。
+          required: true
+        - label: 我未在此粘贴令牌、密码或其他敏感信息。
+          required: true
